@@ -16,3 +16,8 @@ https://docs.google.com/document/d/1smYSPT9m_TGtYyer_mGkhCR1T4JQa8TslNXrnZ74Mfc/
 
 Scambusters Companion Extension—auto reporting and that information.
 Guide here: 
+
+
+Leaderboard Here:
+
+https://www.intelligenceforgood.org/scambusters-leaderboard
