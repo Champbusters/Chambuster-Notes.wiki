@@ -2,7 +2,6 @@
 
 blockchain.com
 
-/check for websites
 
 CAN SUBMIT THE WALLET ON THAT SPECIFIC DOMAIN
 /wallet (ADDRESS)
