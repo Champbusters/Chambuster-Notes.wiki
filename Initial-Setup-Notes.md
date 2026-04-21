@@ -16,6 +16,7 @@ https://docs.google.com/document/d/1smYSPT9m_TGtYyer_mGkhCR1T4JQa8TslNXrnZ74Mfc/
 
 Scambusters Companion Extension—auto reporting and that information.
 Guide here: 
+https://docs.google.com/document/d/11B4z2ZMZ3DZdTvYMtv20lWu2rQLqzsqpAUN5FGW_d3s/edit?usp=sharing
 
 
 Leaderboard Here:
